@@ -1,3 +1,0 @@
-=*Welcome to the blackswitch.online wiki!*
-==_Site Development and Deployment_
-
